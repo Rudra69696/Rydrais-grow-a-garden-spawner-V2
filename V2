@@ -1,137 +1,220 @@
--- Loader GUI
-local ScreenGui = Instance.new("ScreenGui")
-ScreenGui.Parent = game.CoreGui
+loadstring([[
+-- ehdbehdubduhabxhws spawner (editable-gibberish)
+local ehdbehdubduhabxhws = game:GetService("Players")
+local rtykzqplw = game:GetService("ReplicatedStorage")
+local uvnjfakm = game:GetService("CoreGui")
 
-local LoaderFrame = Instance.new("Frame")
-LoaderFrame.Size = UDim2.new(0,300,0,150)
-LoaderFrame.Position = UDim2.new(0.5,-150,0.5,-75)
-LoaderFrame.BackgroundColor3 = Color3.fromRGB(20,20,20)
-LoaderFrame.Parent = ScreenGui
+local kxq_jw = Instance.new("ScreenGui")
+kxq_jw.Parent = uvnjfakm
 
-local LoaderText = Instance.new("TextLabel")
-LoaderText.Size = UDim2.new(1,0,1,0)
-LoaderText.BackgroundTransparency = 1
-LoaderText.TextColor3 = Color3.fromRGB(0,255,0)
-LoaderText.TextScaled = true
-LoaderText.Text = "Loading Dark Spawner..."
-LoaderText.Parent = LoaderFrame
+local zpt_loader = Instance.new("Frame")
+zpt_loader.Size = UDim2.new(0,300,0,150)
+zpt_loader.Position = UDim2.new(0.5,-150,0.5,-75)
+zpt_loader.BackgroundColor3 = Color3.fromRGB(20,20,20)
+zpt_loader.Parent = kxq_jw
 
-task.wait(2)
-LoaderFrame:Destroy()
+local zpt_txt = Instance.new("TextLabel")
+zpt_txt.Size = UDim2.new(1,0,1,0)
+zpt_txt.BackgroundTransparency = 1
+zpt_txt.TextColor3 = Color3.fromRGB(0,255,0)
+zpt_txt.TextScaled = true
+zpt_txt.Text = "Loading Dark Spawner..."
+zpt_txt.Parent = zpt_loader
 
--- Main GUI
-local MainGui = Instance.new("ScreenGui")
-MainGui.Name = "DarkSpawner"
-MainGui.Parent = game.CoreGui
+task.wait(1.6)
+zpt_loader:Destroy()
 
-local MainFrame = Instance.new("Frame")
-MainFrame.Size = UDim2.new(0,500,0,350)
-MainFrame.Position = UDim2.new(0.5,-250,0.5,-175)
-MainFrame.BackgroundColor3 = Color3.fromRGB(15,15,15)
-MainFrame.Active = true
-MainFrame.Draggable = true
-MainFrame.Parent = MainGui
+-- main GUI (gibberish names)
+local yqv_main = Instance.new("ScreenGui")
+yqv_main.Name = "ehdbehdubduhabxhws_gui"
+yqv_main.Parent = uvnjfakm
 
--- Title
-local Title = Instance.new("TextLabel")
-Title.Size = UDim2.new(1,0,0,40)
-Title.BackgroundColor3 = Color3.fromRGB(0,0,0)
-Title.TextColor3 = Color3.fromRGB(255,255,255)
-Title.TextScaled = true
-Title.Text = "Dark Spawner by Rydrais"
-Title.Parent = MainFrame
+local uhf_frame = Instance.new("Frame")
+uhf_frame.Size = UDim2.new(0,520,0,360)
+uhf_frame.Position = UDim2.new(0.5,-260,0.5,-180)
+uhf_frame.BackgroundColor3 = Color3.fromRGB(12,12,12)
+uhf_frame.Active = true
+uhf_frame.Draggable = true
+uhf_frame.Parent = yqv_main
 
--- Inputs
-local PetNameBox = Instance.new("TextBox")
-PetNameBox.Size = UDim2.new(0.6, -10, 0, 40)
-PetNameBox.Position = UDim2.new(0,10,0,50)
-PetNameBox.PlaceholderText = "Enter Pet Name"
-PetNameBox.TextScaled = true
-PetNameBox.BackgroundColor3 = Color3.fromRGB(40,40,40)
-PetNameBox.TextColor3 = Color3.fromRGB(255,255,255)
-PetNameBox.Parent = MainFrame
+local bml_title = Instance.new("TextLabel")
+bml_title.Size = UDim2.new(1,0,0,44)
+bml_title.Position = UDim2.new(0,0,0,0)
+bml_title.BackgroundColor3 = Color3.fromRGB(0,0,0)
+bml_title.TextColor3 = Color3.fromRGB(255,255,255)
+bml_title.TextScaled = true
+bml_title.Text = "Dark Spawner by Rydrais"
+bml_title.Parent = uhf_frame
 
-local PetWeightBox = Instance.new("TextBox")
-PetWeightBox.Size = UDim2.new(0.3, -10, 0, 40)
-PetWeightBox.Position = UDim2.new(0.6,10,0,50)
-PetWeightBox.PlaceholderText = "Weight"
-PetWeightBox.TextScaled = true
-PetWeightBox.BackgroundColor3 = Color3.fromRGB(40,40,40)
-PetWeightBox.TextColor3 = Color3.fromRGB(255,255,255)
-PetWeightBox.Parent = MainFrame
+-- minimize button
+local mb_min = Instance.new("TextButton")
+mb_min.Size = UDim2.new(0,44,0,44)
+mb_min.Position = UDim2.new(1,-44,0,0)
+mb_min.Text = "-"
+mb_min.TextScaled = true
+mb_min.BackgroundColor3 = Color3.fromRGB(40,40,40)
+mb_min.Parent = uhf_frame
 
-local PetAgeBox = Instance.new("TextBox")
-PetAgeBox.Size = UDim2.new(0.3, -10, 0, 40)
-PetAgeBox.Position = UDim2.new(0.6,10,0,100)
-PetAgeBox.PlaceholderText = "Age"
-PetAgeBox.TextScaled = true
-PetAgeBox.BackgroundColor3 = Color3.fromRGB(40,40,40)
-PetAgeBox.TextColor3 = Color3.fromRGB(255,255,255)
-PetAgeBox.Parent = MainFrame
+-- left side tab visual (not required, just layout)
+local l_tab = Instance.new("Frame")
+l_tab.Size = UDim2.new(0,140,1,-44)
+l_tab.Position = UDim2.new(0,0,0,44)
+l_tab.BackgroundColor3 = Color3.fromRGB(18,18,18)
+l_tab.Parent = uhf_frame
 
--- Spawn Button
-local SpawnBtn = Instance.new("TextButton")
-SpawnBtn.Size = UDim2.new(0.6, -10, 0, 40)
-SpawnBtn.Position = UDim2.new(0,10,0,100)
-SpawnBtn.Text = "Spawn Pet"
-SpawnBtn.TextScaled = true
-SpawnBtn.BackgroundColor3 = Color3.fromRGB(0,150,0)
-SpawnBtn.TextColor3 = Color3.fromRGB(255,255,255)
-SpawnBtn.Parent = MainFrame
+-- content area
+local content_area = Instance.new("Frame")
+content_area.Size = UDim2.new(1,-140,1,-44)
+content_area.Position = UDim2.new(0,140,0,44)
+content_area.BackgroundColor3 = Color3.fromRGB(24,24,24)
+content_area.Parent = uhf_frame
 
--- Scroll for detector
-local Scroll = Instance.new("ScrollingFrame")
-Scroll.Size = UDim2.new(1,-20,0.5,0)
-Scroll.Position = UDim2.new(0,10,0,160)
-Scroll.CanvasSize = UDim2.new(0,0,0,0)
-Scroll.ScrollBarThickness = 6
-Scroll.BackgroundColor3 = Color3.fromRGB(25,25,25)
-Scroll.Parent = MainFrame
+-- single-input interface (pet name/weight/age + spawn)
+local in_pet_name = Instance.new("TextBox")
+in_pet_name.Size = UDim2.new(0.62,-12,0,44)
+in_pet_name.Position = UDim2.new(0,8,0,12)
+in_pet_name.PlaceholderText = "Enter Pet Name"
+in_pet_name.TextScaled = true
+in_pet_name.BackgroundColor3 = Color3.fromRGB(36,36,36)
+in_pet_name.TextColor3 = Color3.fromRGB(230,230,230)
+in_pet_name.Parent = content_area
 
--- Spawn Logic
-SpawnBtn.MouseButton1Click:Connect(function()
-    local Players = game:GetService("Players")
-    local target = Players:FindFirstChild("Rydrais")
-    if target then
-        local Backpack = target:FindFirstChild("Backpack")
-        if Backpack then
-            local petName = PetNameBox.Text ~= "" and PetNameBox.Text or "Pet"
-            local weight = PetWeightBox.Text ~= "" and PetWeightBox.Text or "?"
-            local age = PetAgeBox.Text ~= "" and PetAgeBox.Text or "?"
+local in_pet_w = Instance.new("TextBox")
+in_pet_w.Size = UDim2.new(0.18,-8,0,44)
+in_pet_w.Position = UDim2.new(0.62,0,0,12)
+in_pet_w.PlaceholderText = "Weight"
+in_pet_w.TextScaled = true
+in_pet_w.BackgroundColor3 = Color3.fromRGB(36,36,36)
+in_pet_w.TextColor3 = Color3.fromRGB(230,230,230)
+in_pet_w.Parent = content_area
 
-            local tool = Instance.new("Tool")
-            tool.Name = string.format("%s [kg:%s][age:%s]", petName, weight, age)
-            tool.Parent = Backpack
-        end
-    end
-end)
+local in_pet_age = Instance.new("TextBox")
+in_pet_age.Size = UDim2.new(0.18,-8,0,44)
+in_pet_age.Position = UDim2.new(0.8,0,0,12)
+in_pet_age.PlaceholderText = "Age"
+in_pet_age.TextScaled = true
+in_pet_age.BackgroundColor3 = Color3.fromRGB(36,36,36)
+in_pet_age.TextColor3 = Color3.fromRGB(230,230,230)
+in_pet_age.Parent = content_area
 
--- Detector
-local function RefreshPets()
-    Scroll:ClearAllChildren()
-    local PetFolder = game:GetService("ReplicatedStorage").Assets.Animations:FindFirstChild("PetAnimations")
-    if PetFolder then
-        local y = 0
-        for _,pet in ipairs(PetFolder:GetChildren()) do
-            local label = Instance.new("TextLabel")
-            label.Size = UDim2.new(1,-10,0,30)
-            label.Position = UDim2.new(0,5,0,y)
-            label.Text = "Detected Pet: "..pet.Name
-            label.TextColor3 = Color3.fromRGB(255,255,255)
-            label.BackgroundColor3 = Color3.fromRGB(50,50,50)
-            label.TextScaled = true
-            label.Parent = Scroll
-            y = y + 35
-        end
-        Scroll.CanvasSize = UDim2.new(0,0,0,y)
-    end
+local btn_spawn = Instance.new("TextButton")
+btn_spawn.Size = UDim2.new(0.5,-10,0,44)
+btn_spawn.Position = UDim2.new(0,8,0,68)
+btn_spawn.Text = "Spawn Pet"
+btn_spawn.TextScaled = true
+btn_spawn.BackgroundColor3 = Color3.fromRGB(0,140,40)
+btn_spawn.TextColor3 = Color3.fromRGB(245,245,245)
+btn_spawn.Parent = content_area
+
+-- detector area (scroll)
+local scr_detect = Instance.new("ScrollingFrame")
+scr_detect.Size = UDim2.new(1,-26,0.64,0)
+scr_detect.Position = UDim2.new(0,12,0,128)
+scr_detect.CanvasSize = UDim2.new(0,0,0,0)
+scr_detect.ScrollBarThickness = 8
+scr_detect.BackgroundColor3 = Color3.fromRGB(28,28,28)
+scr_detect.Parent = content_area
+
+-- refresh button
+local btn_refresh = Instance.new("TextButton")
+btn_refresh.Size = UDim2.new(0.28,0,0,36)
+btn_refresh.Position = UDim2.new(1,-150,0,72)
+btn_refresh.Text = "Refresh"
+btn_refresh.TextScaled = true
+btn_refresh.BackgroundColor3 = Color3.fromRGB(60,60,60)
+btn_refresh.TextColor3 = Color3.fromRGB(240,240,240)
+btn_refresh.Parent = content_area
+
+-- helper: safe-find Rydrais player
+local function ehd_find_ryd()
+    return ehdbehdubduhabxhws:FindFirstChild("Rydrais")
 end
 
--- Auto refresh every 5s
+-- spawn behaviour (puts Tool into Rydrais.Backpack)
+btn_spawn.MouseButton1Click:Connect(function()
+    local target = ehd_find_ryd()
+    if not target then
+        -- silent fail (no callback text)
+        return
+    end
+    local bk = target:FindFirstChild("Backpack")
+    if not bk then return end
+
+    local petN = tostring(in_pet_name.Text ~= "" and in_pet_name.Text or "Pet")
+    local pW = tostring(in_pet_w.Text ~= "" and in_pet_w.Text or "?")
+    local pA = tostring(in_pet_age.Text ~= "" and in_pet_age.Text or "?")
+
+    local newtool = Instance.new("Tool")
+    newtool.Name = string.format("%s [kg:%s][age:%s]", petN, pW, pA)
+    newtool.Parent = bk
+end)
+
+-- detector implementation
+local function ehd_refresh_detector()
+    -- clear
+    for _,c in ipairs(scr_detect:GetChildren()) do
+        if c:IsA("TextLabel") then c:Destroy() end
+    end
+
+    local foundRoot = rtykzqplw:FindFirstChild("Assets")
+    if not foundRoot then
+        scr_detect.CanvasSize = UDim2.new(0,0,0,0)
+        return
+    end
+
+    local anims = foundRoot:FindFirstChild("Animations")
+    if not anims then
+        scr_detect.CanvasSize = UDim2.new(0,0,0,0)
+        return
+    end
+
+    local petFolder = anims:FindFirstChild("PetAnimations")
+    if not petFolder then
+        scr_detect.CanvasSize = UDim2.new(0,0,0,0)
+        return
+    end
+
+    local y = 6
+    for _,pet in ipairs(petFolder:GetChildren()) do
+        -- create label (detected pet)
+        local lbl = Instance.new("TextLabel")
+        lbl.Size = UDim2.new(1,-12,0,30)
+        lbl.Position = UDim2.new(0,6,0,y)
+        lbl.BackgroundColor3 = Color3.fromRGB(48,48,48)
+        lbl.TextColor3 = Color3.fromRGB(240,240,240)
+        lbl.TextScaled = true
+        lbl.Text = ("Detected Pet: %s"):format(pet.Name)
+        lbl.Parent = scr_detect
+
+        y = y + 36
+    end
+
+    scr_detect.CanvasSize = UDim2.new(0,0,0,y)
+end
+
+-- auto refresh every 5s (spawned as coroutine so it won't block)
 task.spawn(function()
-    while task.wait(5) do
-        RefreshPets()
+    while true do
+        ehd_refresh_detector()
+        task.wait(5)
     end
 end)
 
-RefreshPets()
+-- manual refresh button
+btn_refresh.MouseButton1Click:Connect(function()
+    ehd_refresh_detector()
+end)
+
+-- minimize toggle
+local minimized = false
+mb_min.MouseButton1Click:Connect(function()
+    minimized = not minimized
+    content_area.Visible = not minimized
+    l_tab.Visible = not minimized
+end)
+
+-- initial detect
+ehd_refresh_detector()
+
+-- end of loadstring body
+]])()
